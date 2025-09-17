@@ -4,17 +4,6 @@ This wiki will guide you through building your own Metar Map, including parts li
 
 ---
 
-## Table of Contents
-
-- [Parts List](#parts-list)
-- [Printable Map Resources](#printable-map-resources)
-- [Assembly Guide](#assembly-guide)
-- [Software Setup](#software-setup)
-- [Configuration](#configuration)
-- [Troubleshooting](#troubleshooting)
-
----
-
 ## Parts List
 
 - [Raspberry Pi Zero (or similar)](https://www.amazon.com/Raspberry-Zero-Bluetooth-RPi-2W/dp/B09LH5SBPS/ref=sr_1_1?crid=3S2XTXAX4YUFP&dib=eyJ2IjoiMSJ9.3BENuF2Ktu1UHOlVshSOQbzOMw-RCTR_xgvcMZPiKB_TiMbTC0Kfmvd9ccD-1WiPJLMJqNdHo1oWbAVUEYdPMjRywUyxBLjKdrCJLC5h74NPCTTCAak0YtYWDAach9n6jRauqD7F1YDtLiMrh0jt8usRTxDjcJiPNpAyQtv7YBP-BMORAELAgqDtDDkAPC9LW2Gvmm0icgGXhc5-MtCSB5Cjkx4CzMvsPYqU3GqQrrQ.MSn2KXRrloY-66dseiaSh4hlz5jFc69nW_ZynQFkAJI&dib_tag=se&keywords=raspberry+pi+zero+2+w&qid=1758076863&sprefix=raspberry+pi+zero+2+w%2Caps%2C163&sr=8-1)
@@ -29,15 +18,11 @@ This wiki will guide you through building your own Metar Map, including parts li
 - Printed map (see the [assets](./assets/) folder). I printed mine at Staples. Make sure it is a pdf and of high quality.
 - [12x18 Picture Frame](https://www.walmart.com/ip/Mainstays-12x18-Front-Loading-Wall-Picture-Frame-Black/42247818?classType=VARIANT&athbdg=L1200&from=/search)
 
----
-
 ## Printable Map Resources
 
 Below are high-resolution PDF maps designed for 12x18 inch printing. Click to download and print at your local print shop. I used Staples. Additionally, you can find high quality [VFR Charts](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/) online. Make sure they are the right aspect ratio for your frame.
 
 - [Charlotte-12x18](./assets/North-Carolina-Map-12x18.pdf)
-
----
 
 ## Assembly Guide
 
@@ -63,19 +48,13 @@ Below are high-resolution PDF maps designed for 12x18 inch printing. Click to do
 6. **Power up and test:**  
    Connect power and run the Metar Map software.
 
----
-
 ## Software Setup
 
 See the [README](../README.md) for instructions on installing and configuring the Metar Map software.
 
----
-
 ## Configuration
 
 Customize your LED colors, blink patterns, and airport list in the `config.yaml` file.
-
----
 
 ## Troubleshooting
 
